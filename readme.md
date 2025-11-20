@@ -1,5 +1,6 @@
 # EVADE CLOUDFLARE
 
+[By JATE](https://github.com/jate17)
 
 Questo esempio permette di scaricare in maniera massiccia file PDF, si potrebbe applicare ad altre necessità.
 

@@ -2,6 +2,8 @@
 
 [By JATE](https://github.com/jate17)
 
+[jate.wtf](https://jate.wtf/posts/evade-cloudflare/)
+
 Questo esempio permette di scaricare in maniera massiccia file PDF, si potrebbe applicare ad altre necessità.
 
 #### Versione di Selenium ChromeDriver modificata utile per evitare rilevamenti
